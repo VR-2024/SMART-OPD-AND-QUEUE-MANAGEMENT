@@ -20,7 +20,7 @@ echo Starting application in new window...
 echo.
 
 REM Start the application in a new command window
-start "SmartOPD Terminal" cmd /k "SmartOPD_Clean.exe"
+start "SmartOPD Terminal" cmd /k "SmartOPD_Static.exe"
 
 echo Application started in new window.
 echo You can close this launcher window.

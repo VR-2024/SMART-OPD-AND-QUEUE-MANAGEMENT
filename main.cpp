@@ -24,7 +24,7 @@ int main() {
     QueueManager queueManager;
     int choice;
 
-    clearScreen();
+    // clearScreen(); // Commented out to test
     std::cout << "================================================================\n";
     std::cout << "                    SMARTOPD TERMINAL                           \n";
     std::cout << "              Hospital OPD Queue Management                     \n";
